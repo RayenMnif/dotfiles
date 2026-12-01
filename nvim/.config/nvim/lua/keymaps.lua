@@ -4,6 +4,7 @@ local function launch_agent(cmd)
   vim.cmd("startinsert")
 end
 vim.keymap.set("n", "<leader>oc", function() launch_agent("opencode") end, { desc = "OpenCode Agent" })
+vim.keymap.set("n", "<leader>cld", function() launch_agent("claude") end, { desc = "Claude Agent" })
 vim.keymap.set("n", "<leader>cd", function() launch_agent("codex") end, { desc = "Codex Agent" })
 vim.keymap.set("t", "<C-\\><C-\\>", "<C-\\><C-n>", { desc = "Leave terminal mode" })
 
