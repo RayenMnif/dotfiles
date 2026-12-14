@@ -115,6 +115,13 @@ hl.config({ cursor = { no_hardware_cursors = false } })
 ---- LOOK AND FEEL ----
 -----------------------
 
+hl.window_rule({
+    float = true,
+    center = false,
+    match = {
+        class = "^(scrcpy)$",
+    },
+})
 -- Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
 hl.config({
     general = {
