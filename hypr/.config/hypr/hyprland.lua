@@ -295,6 +295,16 @@ hl.device({
     enabled = false,
 })
 
+-- On every focus change Hyprland ORs the Caps Lock state of ALL physical keyboards
+-- (SeatManager::setKeyboardFocus; share_states can't turn this off for physical ones),
+-- and syncs every LED to the last-used keyboard, so a Caps Lock left on the laptop
+-- keyboard is invisible yet makes typing uppercase after switching monitors.
+-- shortcut: laptop Caps Lock key does nothing; remove this if you type on the laptop alone.
+hl.device({
+    name       = "at-translated-set-2-keyboard",
+    kb_options = "caps:none",
+})
+
 
 ---------------------
 ---- KEYBINDINGS ----
